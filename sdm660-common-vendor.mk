@@ -58,7 +58,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sdm660-common/proprietary/vendor/etc/init/port-bridge.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/port-bridge.rc \
     vendor/motorola/sdm660-common/proprietary/vendor/etc/init/qcrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qcrild.rc \
     vendor/motorola/sdm660-common/proprietary/vendor/etc/init/vendor.display.color@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.display.color@1.0-service.rc \
-    vendor/motorola/sdm660-common/proprietary/vendor/etc/init/vendor.qti.hardware.perf@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.perf@2.0-service.rc \
     vendor/motorola/sdm660-common/proprietary/vendor/etc/init/vendor.qti.hardware.qteeconnector@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.qteeconnector@1.0-service.rc \
     vendor/motorola/sdm660-common/proprietary/vendor/etc/izat.conf:$(TARGET_COPY_OUT_VENDOR)/etc/izat.conf \
     vendor/motorola/sdm660-common/proprietary/vendor/etc/lowi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/lowi.conf \
@@ -118,7 +117,6 @@ PRODUCT_PACKAGES += \
     libQTapGLES \
     libq3dtools_adreno \
     libq3dtools_esx \
-    vendor.qti.hardware.iop@2.0-impl \
     vulkan.adreno \
     lib-imsSDP \
     lib-imscmservice \
@@ -173,8 +171,6 @@ PRODUCT_PACKAGES += \
     libnetmgr \
     libpdmapper \
     libpdnotifier \
-    libperfconfig \
-    libperfgluelayer \
     libperipheral_client \
     libqcci_legacy \
     libqcmaputils \
@@ -189,11 +185,6 @@ PRODUCT_PACKAGES += \
     libqmi_encdec \
     libqmiservices \
     libqseed3 \
-    libqti-iopd-client \
-    libqti-perfd-client \
-    libqti-perfd \
-    libqti-util \
-    libqti-utils \
     libqtigef \
     librcc \
     librs_adreno \
@@ -213,8 +204,6 @@ PRODUCT_PACKAGES += \
     vendor.display.color@1.1 \
     vendor.display.color@1.2 \
     vendor.display.postproc@1.0 \
-    vendor.qti.hardware.iop@1.0_vendor \
-    vendor.qti.hardware.iop@2.0_vendor \
     vendor.qti.hardware.radio.am@1.0 \
     vendor.qti.hardware.radio.ims@1.0 \
     vendor.qti.hardware.radio.ims@1.1 \
@@ -419,14 +408,12 @@ PRODUCT_PACKAGES += \
     adsprpcd \
     cnd \
     cnss-daemon \
-    energy-awareness \
     fm_qsoc_patches \
     hvdcp_opti \
     android.hardware.bluetooth@1.0-service-qti \
     android.hardware.drm@1.2-service.widevine \
     qcrild \
     vendor.display.color@1.0-service \
-    vendor.qti.hardware.perf@2.0-service \
     vendor.qti.hardware.qteeconnector@1.0-service \
     ims_rtp_daemon \
     imsdatadaemon \
