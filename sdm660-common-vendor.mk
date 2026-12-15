@@ -437,6 +437,7 @@ PRODUCT_PACKAGES += \
     loc_launcher \
     lowi-server \
     mlid \
+    mm-pp-dpps \
     msm_irqbalance \
     netmgrd \
     pd-mapper \
