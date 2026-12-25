@@ -2310,6 +2310,45 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libdualcameraddm",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libdualcameraddm.so",
+            ],
+            shared_libs: [
+                "libz",
+                "libdl",
+                "liblog",
+                "libm",
+                "libstdc++_vendor",
+                "libc",
+            ],
+        },
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libdualcameraddm.so",
+            ],
+            shared_libs: [
+                "libz",
+                "libdl",
+                "liblog",
+                "libm",
+                "libstdc++_vendor",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libfastcvopt",
     owner: "motorola",
     strip: {
@@ -4248,6 +4287,32 @@ cc_prebuilt_library_shared {
                 "libc",
                 "libm",
                 "libdl",
+            ],
+        },
+    },
+    compile_multilib: "both",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libvideobokeh",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib64/libvideobokeh.so",
+            ],
+            shared_libs: [
+                "libz",
+                "libdl",
+                "liblog",
+                "libm",
+                "libstdc++_vendor",
+                "libc",
             ],
         },
     },
